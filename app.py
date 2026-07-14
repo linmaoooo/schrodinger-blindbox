@@ -28,7 +28,7 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 st.markdown("<h1 class='main-title'>📦 薛丁格的盲盒 📦</h1>", unsafe_allow_html=True)
-st.markdown("<h3 class='sub-title'>—— 在拆開之前，它處於無限可能性的疊加態 ——</h3>", unsafe_allow_html=True)
+st.markdown("<h3 class='sub-title'>在拆開之前，它處於無限可能性的疊加態</h3>", unsafe_allow_html=True)
 
 # 2. 上傳圖片
 uploaded_file = st.file_uploader("📸 請上傳或拍下盲盒的『頂部俯視照』：", type=["png", "jpg", "jpeg"])
